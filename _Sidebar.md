@@ -1,0 +1,81 @@
+# 0. Liens
+
+* [[Application]]
+* [[Gestionnaire de sources]]
+* [[Gestionnaire de tâches]]
+* [[Gestionnaire de temps]]
+* [[Vidéo de présentation]]
+
+# 1. Projet
+
+* [[Objectif du projet]]
+* [[Maquettes et schémas]]
+* [[Contraintes techniques]]
+* [[Demandes fonctionnelles]]
+
+# 2. Client
+
+* [[Description du client]]
+* [[Description des utilisateurs cibles]]
+* [[Réunions avec le client]]
+* [[Notes des réunions]]
+
+# 3. Backlog
+
+* [[Description des types d'utilisateurs]]
+* [[User stories]]
+
+# 4. Intégration
+
+* [[Les aspects "intégration"]]
+
+# 5. Sprints
+
+* [[Sprint 1]]
+* [[Sprint 2]]
+* [[Sprint 3]]
+* [[Sprint 4]]
+* [[Sprint 5]]
+# 6. Technologie
+
+* [[Analyse du frontend]]
+* [[Analyse du backend]]
+* [[Analyse des services d'hébergement]]
+* [[Analyse du matériel hardware]]
+
+
+# 7. Architecture / Schémas
+
+* [[Les bases du projet]]
+* [[Bonnes pratiques utilisées]]
+* [[Structure Backend]]
+* [[DB]]
+* [[API]]
+* [[Fonctionnements intéressants du projet]]
+
+# 8. Testing
+* [[Tests unitaires]]
+* [[Tests d'intégration]]
+* [[Tests End 2 End]]
+
+# 9. Sécurité
+* [[Sécurité]]
+
+# 10. Devops
+* [[Réalisations]]
+
+# 11. GDPR
+* [[Réflexions et mesures mises en place]]
+
+# 12. RSE
+* [[Réflexions, analyses et actions]]
+
+# 13. A mettre en avant
+* [[Aspects]]
+
+# 14. Manuel d'installation
+* [[Installation]]
+
+# 15. Ressources
+
+# 16. Résumés personnels
