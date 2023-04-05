@@ -2,7 +2,7 @@
   <img src="https://i.imgur.com/9fmWw65.jpg">
 </p>
 
-<h1 align="center">Projet Integration : *insérérer nom projet* </h1>
+<h1 align="center">Titre du TFE</h1>
 
 <p align="center">
   Groupe : DELANNOIT Grégoire et WAETERMANS Arnaud.
