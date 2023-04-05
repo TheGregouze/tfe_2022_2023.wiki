@@ -1,7 +1,6 @@
 # 0. Liens
 
 * [[Application]]
-* [[Gestionnaire de sources]]
 * [[Gestionnaire de tâches]]
 * [[Gestionnaire de temps]]
 * [[Vidéo de présentation]]
