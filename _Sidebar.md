@@ -3,7 +3,6 @@
 * [[Application]]
 * [[Gestionnaire de tâches]]
 * [[Gestionnaire de temps]]
-* [[Vidéo de présentation]]
 
 # 1. Projet
 
